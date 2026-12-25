@@ -1,18 +1,28 @@
-# GitHub Repository Bootstrap
+# HiringOpsForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Hiring operations workspace covering role intake, competency definition, candidate-pipeline coordination, resume review, initial candidate conversations, interview preparation, and evidence summaries, with final decisions kept human-owned.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Hiring teams coordinate information across roles, candidates, recruiters, and interviewers. Role expectations, candidate materials, early conversations, and interview evidence can be fragmented across tools and people. HiringOpsForge is intended to help teams organize this workflow and prepare consistent, reviewable evidence for human decision-makers.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Structuring role intake and competency expectations.
+- Coordinating candidate-pipeline stages and recruiter workflows.
+- Supporting resume review and initial candidate conversations.
+- Preparing interviewers with role-relevant context and structured questions.
+- Summarizing evidence and feedback while preserving source and uncertainty.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of improved hiring quality, bias elimination, or guaranteed outcomes. Final accept/reject decisions remain human-owned.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not HiringOpsForge product capabilities.
 
 ## Why this exists
 
